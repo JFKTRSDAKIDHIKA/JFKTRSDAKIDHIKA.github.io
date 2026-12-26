@@ -44,7 +44,7 @@ Designed and implemented a coherent QPSK receiver on RTL-SDR / Simulink. The rec
 ## Experience
 
 **Intern, Cross-Arch & Arch Performance Evaluation and Benchmarking**<br>
-*SPEC 2026, Beijing Open Source Chip Research Institute* · July 2026 – present
+*SPEC 2026, Beijing Open Source Chip Research Institute* · July 2026 – September 2026
 
 Working under Dr. Fang Li on benchmarking and characterizing processor performance across ISAs and microarchitectures using the SPEC CPU 2006 suite. The work compares architectural bottlenecks and quantifies microarchitectural efficiency differences across RISC-V, ARM, and x86 platforms.
 
