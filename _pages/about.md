@@ -17,11 +17,6 @@ Shuao Jia is currently a fourth-year undergraduate student in Electrical Enginee
 Beijing University of Posts and Telecommunications (BUPT), Beijing, China<br>
 September 2023 – July 2027 (expected)
 
-<!-- - Weighted average: **91.1 / 100** (top **4.6%**, as of January 2026)
-- CET-4: 664 · CET-6: 566 -->
-
-
-
 ## Publications
 
 - **Shuao Jia**, Zichao Ling, Chen Bai, Kang Zhao, Jianwang Zhai, “Tri-Stack-PIM: A Heterogeneous Multi-Die 3D-Integrated Processing-in-Memory Architecture for Efficient LLM Inference,” IEEE/ACM International Conference on Computer-Aided Design (**ICCAD**), San Jose, CA, USA, Nov. 8–12, 2026.
