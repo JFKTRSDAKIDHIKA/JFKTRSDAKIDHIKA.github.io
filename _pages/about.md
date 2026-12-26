@@ -7,13 +7,13 @@ redirect_from:
   - /about.html
 ---
 
-Shuao Jia is currently a fourth-year undergraduate student in Electrical Engineering at Beijing University of Posts and Telecommunications (BUPT). His research interests include **computer architecture, VLSI design, and electronic design automation (EDA)**. He will join the **Shanghai Institute of Semiconductor Innovation (SISI)** as a doctoral student in Fall 2027, where he will work on compelling challenges across the computing stack.
+Shuao Jia is currently a fourth-year undergraduate student in Communication Engineering at Beijing University of Posts and Telecommunications (BUPT). His research interests include **computer architecture, VLSI design, and electronic design automation (EDA)**. He will join the **Shanghai Institute of Semiconductor Innovation (SISI)** as a doctoral student in Fall 2027, where he will work on compelling challenges across the computing stack.
 
 
 
 ## Education
 
-**B.Eng. in Electrical Engineering**<br>
+**B.Eng. in Communication Engineering**<br>
 Beijing University of Posts and Telecommunications (BUPT), Beijing, China<br>
 September 2023 – July 2027 (expected)
 
