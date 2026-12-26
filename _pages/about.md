@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Shu-ao Jia | 贾树傲"
+title: "Shu-ao Jia"
 author_profile: true
 redirect_from:
   - /about/

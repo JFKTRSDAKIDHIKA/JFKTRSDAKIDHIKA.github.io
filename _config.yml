@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Shu-ao Jia | 贾树傲"
+title                    : "Shu-ao Jia"
 title_separator          : "-"
 name                     : &name "Shu-ao Jia"
 description              : &description "Undergraduate researcher in computer architecture, VLSI design, and design automation."
@@ -25,7 +25,7 @@ author:
   # Biographic information
   # Add a headshot to images/ and set its filename here when available.
   avatar           : "profile-compact.png"
-  name             : "Shu-ao Jia (贾树傲)"
+  name             : "Shu-ao Jia"
   pronouns         :
   bio              : "Undergraduate researcher in computer architecture, VLSI design, and design automation."
   location         : "Beijing, China"
